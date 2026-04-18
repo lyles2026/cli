@@ -4,7 +4,7 @@
   "description": "",
   "type": "module",
   "bin": {
-    "cli-2":"./index.js"
+    "cli2": "./index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -14,6 +14,7 @@
   "license": "ISC",
   "packageManager": "pnpm@10.31.0",
   "dependencies": {
-    "commander": "^14.0.3"
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.4"
   }
 }
