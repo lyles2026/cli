@@ -27,12 +27,12 @@ createCmd
     )
 
         const targetDir = path.resolve(projectName)
-        await fs.mkdir(targetDir, { recursive: true })
-
+        const exists = await fs.exists(targetDir)
         if (exists) {
             console.log('目录已存在')
             return
         }
+        await fs.mkdir(targetDir, { recursive: true })
          const features = await checkbox(
         {
             message: '请选择功能',
@@ -48,6 +48,6 @@ createCmd
      console.log(`创建成功:'${projectName}`)
      console.log(`已选功能：${features.join(',') || '无'}`)
     })
-    
-    cmd.addCommand(createCmd)
-    cmd.parse()
+
+cmd.addCommand(createCmd)
+cmd.parse()
