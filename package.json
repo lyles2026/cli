@@ -1,15 +1,25 @@
 {
-  "name": "cli-2",
+  "name": "vue-cli-scaffold",
   "version": "1.0.0",
-  "description": "",
+  "description": "A simple and fast Vue 3 project scaffold with TypeScript, Router, Pinia, ESLint, and Prettier support",
   "type": "module",
   "bin": {
-    "cli2": "./bin/index.js"
+    "vue-scaffold": "./bin/index.js"
   },
   "scripts": {
+    "cli": "node ./bin/index.js",
+    "create": "npm run cli create",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "vue",
+    "vue3",
+    "scaffold",
+    "cli",
+    "generator",
+    "typescript",
+    "vite"
+  ],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.31.0",
